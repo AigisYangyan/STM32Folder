@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"oledtest\startup_stm32f103xb.o"
+"oledtest\main.o"
+"oledtest\gpio.o"
+"oledtest\i2c.o"
+"oledtest\stm32f1xx_it.o"
+"oledtest\stm32f1xx_hal_msp.o"
+"oledtest\stm32f1xx_hal_gpio_ex.o"
+"oledtest\stm32f1xx_hal_i2c.o"
+"oledtest\stm32f1xx_hal.o"
+"oledtest\stm32f1xx_hal_rcc.o"
+"oledtest\stm32f1xx_hal_rcc_ex.o"
+"oledtest\stm32f1xx_hal_gpio.o"
+"oledtest\stm32f1xx_hal_dma.o"
+"oledtest\stm32f1xx_hal_cortex.o"
+"oledtest\stm32f1xx_hal_pwr.o"
+"oledtest\stm32f1xx_hal_flash.o"
+"oledtest\stm32f1xx_hal_flash_ex.o"
+"oledtest\stm32f1xx_hal_exti.o"
+"oledtest\system_stm32f1xx.o"
+"oledtest\font.o"
+"oledtest\oled.o"
+--library_type=microlib --strict --scatter "OledTest\OledTest.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "OledTest.map" -o OledTest\OledTest.axf
