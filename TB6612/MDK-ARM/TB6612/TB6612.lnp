@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"tb6612\startup_stm32f103xb.o"
+"tb6612\main.o"
+"tb6612\gpio.o"
+"tb6612\tim.o"
+"tb6612\stm32f1xx_it.o"
+"tb6612\stm32f1xx_hal_msp.o"
+"tb6612\stm32f1xx_hal_gpio_ex.o"
+"tb6612\stm32f1xx_hal_tim.o"
+"tb6612\stm32f1xx_hal_tim_ex.o"
+"tb6612\stm32f1xx_hal.o"
+"tb6612\stm32f1xx_hal_rcc.o"
+"tb6612\stm32f1xx_hal_rcc_ex.o"
+"tb6612\stm32f1xx_hal_gpio.o"
+"tb6612\stm32f1xx_hal_dma.o"
+"tb6612\stm32f1xx_hal_cortex.o"
+"tb6612\stm32f1xx_hal_pwr.o"
+"tb6612\stm32f1xx_hal_flash.o"
+"tb6612\stm32f1xx_hal_flash_ex.o"
+"tb6612\stm32f1xx_hal_exti.o"
+"tb6612\system_stm32f1xx.o"
+"tb6612\motor.o"
+--library_type=microlib --strict --scatter "TB6612\TB6612.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "TB6612.map" -o TB6612\TB6612.axf
